@@ -1,0 +1,71 @@
+# Node modules
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+
+# React Native packager
+*.packager
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/.idea/
+android/*.iml
+
+# iOS
+ios/Pods/
+ios/build/
+ios/DerivedData/
+ios/*.xcworkspace
+ios/*.xcuserdata/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdata/
+
+# Buck
+buck-out/
+\.buckd/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.DS_Store
+
+# Misc
+.vscode/
+.idea/
+*.iml
+
+# Metro bundler cache
+.metro-cache/
+
+# Jest cache
+jest-cache/
+
+# TypeScript cache (if you use TypeScript in the future)
+*.tsbuildinfo
+
+# Environment files (if you have)
+.env
+.env.local
+.env.*.local
